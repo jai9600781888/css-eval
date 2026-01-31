@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complex Flexbox Layout</title>
+    <style>
+        .container {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background: #9b31be82;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #f9d5e5;
+            display: flex;
+            justify-content: space-around;
+            padding: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            font-size: 20px;
+            color: black;
+        }
+
+        .main {
+            flex: 1;
+            display: flex;
+            flex-direction: row;
+
+        }
+
+        .sidebar {
+            flex: 1;
+            background: #d5f9e5;
+            padding: 20px;
+        }
+
+        .content {
+            flex: 2;
+            background: #e5f0f9;
+            padding: 20px;
+        }
+
+        .extra {
+            flex: 1;
+            background: #f9f0d5;
+            padding: 20px;
+        }
+
+        footer {
+            background: #b5b3b3;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Complex Flexbox Layout</h1>
+        </header>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Projects</a>
+            <a href="#">Contact</a>
+        </nav>
+        <div class="main">
+            <aside class="sidebar">
+                <h2>Sidebar</h2>
+                <p>Links, categories, or extra info here.</p>
+            </aside>
+            <section class="content">
+                <h2>Main Content</h2>
+                <p>This is the main area where your articles, portfolio, or blog posts go.</p>
+            </section>
+            <aside class="extra">
+                <h2>Extra Column</h2>
+                <p>Additional widgets or ads here.</p>
+            </aside>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Nandhini | All Rights Reserved</p>
+        </footer>
+    </div>
+</body>
+
+</html>

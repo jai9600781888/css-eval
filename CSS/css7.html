@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Flexbox Multi-Column Layout</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .column {
+            flex: 1 1 300px;
+            background: #f2a9c2;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+
+        .column h2 {
+            margin-top: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="text-align:center;">Responsive Flexbox Multi-Column Layout</h1>
+
+    <div class="container">
+        <div class="column">
+            <h2>Column 1</h2>
+            <p>Content goes here.</p>
+        </div>
+        <div class="column">
+            <h2>Column 2</h2>
+            <p>Content goes here.</p>
+        </div>
+        <div class="column">
+            <h2>Column 3</h2>
+            <p>Content goes here.</p>
+        </div>
+        <div class="column">
+            <h2>Column 4</h2>
+            <p>Content goes here.</p>
+        </div>
+    </div>
+</body>
+
+</html>

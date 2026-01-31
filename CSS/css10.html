@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Blog Layout</title>
+  <style>
+    body {
+      margin: 0;
+     
+    }
+
+    .container {
+      display: grid;
+      grid-template-areas:
+        "header header"
+        "nav nav"
+        "main sidebar"
+        "footer footer";
+      grid-template-columns: 2fr 1fr;
+      grid-template-rows: auto;
+      gap: 20px;
+      min-height: 100vh;
+    }
+
+    header {
+      grid-area: header;
+      background: #f2a9c2;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      grid-area: nav;
+      background: #f9d5e5;
+      padding: 10px;
+      text-align: center;
+    }
+
+    main {
+      grid-area: main;
+      background: #e5f0f9;
+      padding: 20px;
+    }
+
+    aside {
+      grid-area: sidebar;
+      background: #d5f9e5;
+      padding: 20px;
+    }
+
+    footer {
+      grid-area: footer;
+      background: #ccc;
+      text-align: center;
+      padding: 15px;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        grid-template-areas:
+          "header"
+          "nav"
+          "main"
+          "sidebar"
+          "footer";
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>My Blog</h1>
+    </header>
+
+    <nav>
+      <a href="#">Home</a> | 
+      <a href="#">About</a> | 
+      <a href="#">Contact</a>
+    </nav>
+
+    <main>
+      <h2>Blog Post Title</h2>
+      <p>This is the main content area where blog posts will appear. You can add multiple posts here with headings, images, and text.</p>
+    </main>
+
+    <aside>
+      <h2>Sidebar</h2>
+      <p>Additional widgets, categories, or recent posts go here.</p>
+    </aside>
+
+    <footer>
+      <p>&copy; 2026 My Blog | All Rights Reserved</p>
+    </footer>
+  </div>
+</body>
+</html>

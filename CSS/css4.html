@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Scrollbar Example</title>
+  <style>
+    
+    body {
+      height: 200vh; 
+      font-family: Arial, sans-serif;
+    }
+    ::-webkit-scrollbar {
+      width: 20px;              
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #5566565e;      
+      border-radius: 15px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #1859d1;     
+      border-radius: 6px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #dc17ab;       
+    }
+
+    
+  </style>
+</head>
+<body>
+  <h2>Styled Scrollbar Demo</h2>
+  <p>Scroll down to see the custom scrollbar.</p>
+</body>
+</html>
